@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Rajnandni Kalar
+# 👋 Hi, I'm Rajnandni Rai
 
 ### 💻 Java Full Stack Developer | B.Tech Graduate (2026)
 
